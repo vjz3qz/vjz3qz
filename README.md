@@ -23,6 +23,6 @@ I'm passionate about applying AI and software engineering to solve complex, real
 **Infrastructure:** AWS, Docker, MongoDB, PostgreSQL
 
 ## Connect
-- 📧 vjz3qz@virginia.edu / varunpasupuleti8@gmail.com
+- 📧 varunpasupuleti8@gmail.com
 - 🌐 [varunpasupuleti.com](https://varunpasupuleti.com)
 - 💼 [LinkedIn](https://linkedin.com/in/varunpasupuleti)
