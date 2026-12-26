@@ -1,6 +1,6 @@
 # Varun Pasupuleti
 
-I'm an engineer who keeps ending up in healthcare.
+I'm an engineer, mostly in healthcare.
 
 - **Now:** Forward Deployed Engineer at Palantir, where I've worked on [electronic health records](https://youtu.be/d3FmKfVpn8c)
 - **Before:** Founding engineer at Bronco AI, where I built the first version of its AI verification engineer for chip design
